@@ -1,0 +1,10 @@
+- Prepare a PDF single file using a typesetting system or word processing software. Avoid hand-written solutions.
+- State your full name and study numer on the top of the first page.
+- Do not repeat the statement of the exercise in your hand-in.
+- Assume that the reader of your hand-in has the background in algorithms and complexity that is necessary to enroll for the course.
+- Write your solution, including description of algorithms, in concise, unambiguous natural language as far as possible. 
+- Consider the suggested structure of solution presented in the course (e.g. how to put a problem in NP, how to prove NP-completeness etc.)
+- Use pseudocode only if you believe it is clearer and more compact than a natural-language description. 
+- Do not overformalize your solution. If you introduce a specific formalism, e.g., a regular expression, explain also its semantics (meaning) in natural language. But think twice whether a formalism outside the usual scope of the course is really needed.
+- Structure your hand-in so that it clearly separates the description of solution, the proof of correctness and the analysis of complexity. Avoid mixing these elements.
+- Do not be too verbose in your answer. State your solution precisely and briefly.
